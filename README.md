@@ -47,6 +47,5 @@ Difyのチャットフローで、OpenAIの **gpt-image-2** を使って画像�
 - 画像の中の文字（分量や手順など）には誤りが含まれることがあります。内容は確認してから使ってください
 - 公開URLを共有すると、他の人の利用分も自分のOpenAIアカウントに請求されます
 
-## 開発メモ
-
-当初はAzure OpenAI（Microsoft Foundry）での構築を試みました。しかし、DALL-E 3の提供終了と、gpt-image-2のクォータ（利用枠）が確保できなかったことから、OpenAI APIを直接使う構成に変更しました。
+##　URL
+https://udify.app/chat/f5Z31tPiyzyxHM87
